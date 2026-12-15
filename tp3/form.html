@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <title>les elements de saisie</title>
+</head>
+<body style="background-color: #87ceeb;">
+
+    <h1>les elements de saisie</h1>
+
+    <form action="formulaire.html" method="post">
+        <fieldset>
+            <legend>1er formulaire</legend>
+
+            <table>
+                <tr>
+                    <td>date :</td>
+                    <td><input type="date" size="30"></td>
+                </tr>
+                <tr>
+                    <td>heure :</td>
+                    <td><input type="time"></td>
+                </tr>
+                <tr>
+                    <td>date et heure :</td>
+                    <td><input type="datetime-local" placeholder="saisir une date et heure"></td>
+                </tr>
+                <tr>
+                    <td>mois :</td>
+                    <td><input type="month"></td>
+                </tr>
+                <tr>
+                    <td>semaine :</td>
+                    <td><input type="week"></td>
+                </tr>
+            </table>
+        </fieldset>
+        <input type="submit" value="envoyez">
+    </form>
+
+    <br>
+
+    <form action="formulaire.html" method="post">
+        <fieldset>
+            <legend>2eme formulaire</legend>
+
+            <table>
+                <tr>
+                    <td>salaire ideal :</td>
+                    <td><input type="number" value="1500"></td>
+                </tr>
+                <tr>
+                    <td>etat de bonheur actuel :</td>
+                    <td><input type="range"></td>
+                </tr>
+                <tr>
+                    <td>num telephone :</td>
+                    <td><input type="tel" size="30" placeholder="saisir un num de telephone"></td>
+                </tr>
+                <tr>
+                    <td>adresse email :</td>
+                    <td><input type="email" size="30" placeholder="saisir une @ email"></td>
+                </tr>
+                <tr>
+                    <td>site web :</td>
+                    <td><input type="url" size="30" placeholder="saisir une url"></td>
+                </tr>
+                <tr>
+                    <td>couleur favorite :</td>
+                    <td><input type="color" value="#222222"></td>
+                </tr>
+                <tr>
+                    <td>chaine de recherche :</td>
+                    <td><input type="search" size="30" placeholder="saisir une chaine de recherche"></td>
+                </tr>
+            </table>
+
+            <input type="submit" value="envoyez">
+        </fieldset>
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,4 @@
+1.5em  → 1.5 × 20 = 30px  (relatif au parent)
+1.5rem → 1.5 × 16 = 24px  (relatif à la racine html)
+150%   → 1.5 × 20 = 30px  (relatif au parent)
+24px   → 24px            (absolu)

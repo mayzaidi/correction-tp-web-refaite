@@ -1,0 +1,2 @@
+1) rem suit la taille choisie par l'utilisateur dans son navigateur, alors que px est fixe.
+2) Les balises de titre donnent la structure sémantique de la page (accessibilité, référencement). font-size ne change que l'apparence.

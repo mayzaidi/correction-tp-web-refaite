@@ -1,0 +1,7 @@
+content-box :
+  contenu 300 + padding 2×20 + bordure 2×5 = 350px (boîte)
+  + marges 2×10 = 370px d'espace occupé
+
+border-box :
+  la boîte fait 300px (padding et bordure inclus)
+  + marges 2×10 = 320px d'espace occupé

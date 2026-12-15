@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulaire client</title>
+</head>
+<body>
+
+    <form action="exercice1.html" method="post">
+        <fieldset>
+            <legend>client</legend>
+
+            <table cellpadding="5">
+                <tr>
+                    <td>
+                        <label for="civilite">civilite :</label>
+                    </td>
+                    <td colspan="2">
+                        <input type="radio" name="civilite" id="mademoiselle" value="mademoiselle">
+                        <label for="mademoiselle">mademoiselle</label>
+
+                        <input type="radio" name="civilite" id="madame" value="madame">
+                        <label for="madame">madame</label>
+
+                        <input type="radio" name="civilite" id="monsieur" value="monsieur" checked>
+                        <label for="monsieur">monsieur</label>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <label for="nom">nom/prenom :</label>
+                    </td>
+                    <td colspan="2">
+                        <input type="text" name="nom" id="nom">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <label for="adresse">adresse :</label>
+                    </td>
+                    <td colspan="2">
+                        <textarea name="adresse" id="adresse" rows="4" cols="30"></textarea>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <label for="postal">n postal / ville :</label>
+                    </td>
+                    <td>
+                        <input type="text" name="postal" id="postal">
+                    </td>
+                    <td>
+                        <select name="ville" id="ville">
+                            <option value="">-- choisir une ville --</option>
+                            <option value="ariana">ariana</option>
+                            <option value="beja">beja</option>
+                            <option value="ben arous">ben arous</option>
+                            <option value="bizerte" selected>bizerte</option>
+                            <option value="gabes">gabes</option>
+                            <option value="gafsa">gafsa</option>
+                            <option value="jendouba">jendouba</option>
+                            <option value="kairouan">kairouan</option>
+                            <option value="kasserine">kasserine</option>
+                            <option value="kebili">kebili</option>
+                            <option value="le kef">le kef</option>
+                            <option value="mahdia">mahdia</option>
+                            <option value="la manouba">la manouba</option>
+                            <option value="medenine">medenine</option>
+                            <option value="monastir">monastir</option>
+                            <option value="nabeul">nabeul</option>
+                            <option value="sfax">sfax</option>
+                            <option value="sidi bouzid">sidi bouzid</option>
+                            <option value="siliana">siliana</option>
+                            <option value="sousse">sousse</option>
+                            <option value="tataouine">tataouine</option>
+                            <option value="tozeur">tozeur</option>
+                            <option value="tunis">tunis</option>
+                            <option value="zaghouan">zaghouan</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <label for="pays">pays :</label>
+                    </td>
+                    <td colspan="2">
+                        <select name="pays" id="pays">
+                            <option value="tunisie" selected>tunisie</option>
+                            <option value="france">france</option>
+                            <option value="italie">italie</option>
+                            <option value="espagne">espagne</option>
+                            <option value="grece">grece</option>
+                            <option value="malte">malte</option>
+                            <option value="chypre">chypre</option>
+                            <option value="algerie">algerie</option>
+                            <option value="maroc">maroc</option>
+                            <option value="libye">libye</option>
+                            <option value="egypte">egypte</option>
+                            <option value="mauritanie">mauritanie</option>
+                            <option value="arabie saoudite">arabie saoudite</option>
+                            <option value="emirats arabes unis">emirats arabes unis</option>
+                            <option value="qatar">qatar</option>
+                            <option value="liban">liban</option>
+                            <option value="jordanie">jordanie</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <label>plateformes :</label>
+                    </td>
+                    <td colspan="2">
+                        <input type="checkbox" name="plateformes" id="windows" value="windows">
+                        <label for="windows">windows</label>
+
+                        <input type="checkbox" name="plateformes" id="macintosh" value="macintosh" checked>
+                        <label for="macintosh">macintosh</label>
+
+                        <input type="checkbox" name="plateformes" id="unix" value="unix">
+                        <label for="unix">unix</label>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <label for="application">application(s) :</label>
+                    </td>
+                    <td colspan="2">
+                        <select name="application" id="application">
+                            <option value="bureautique">bureautique</option>
+                            <option value="dao">dao</option>
+                            <option value="stat">statistiques</option>
+                            <option value="sgbd">sgbd</option>
+                            <option value="internet">internet</option>
+                        </select>
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <button type="submit">soumettre</button>
+        <button type="reset">effacer</button>
+    </form>
+
+</body>
+</html>
